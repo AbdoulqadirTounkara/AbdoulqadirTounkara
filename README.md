@@ -13,5 +13,5 @@ Reach me
 
 - Email
       aqtounkara59@protonmail.com
-- Discord
+
         
